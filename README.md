@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&size=15&duration=3600&pause=800&color=C8C2B8&background=101010&center=true&vCenter=true&width=760&height=42&lines=Tech+Lead+Frontend;Angular+%C2%B7+React+%C2%B7+TypeScript;Arquitectura%2C+producto+y+equipos" alt="Tech Lead Frontend. Angular, React y TypeScript." />
+  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&size=15&duration=3600&pause=800&color=C8C2B8&background=101010&center=true&vCenter=true&width=760&height=42&lines=Senior+Frontend+Engineer;Angular+18+%C2%B7+Signals+%C2%B7+TypeScript;aplicaciones+enterprise" alt="Senior Frontend Engineer. Angular 18, Signals, TypeScript, aplicaciones enterprise." />
 </p>
 
 <p align="center">
@@ -32,7 +32,7 @@ Argentina · remoto · cinco años construyendo software en equipos de producto.
 | **01 · Construir** | **02 · Resolver** | **03 · Pensar en el producto** |
 | Aplicaciones web, principalmente con Angular y también con React. | Arquitectura frontend, componentes reutilizables, gestión de estado e integración con backend. | Soluciones mantenibles, trabajo con equipos de diseño y desarrollo, y calidad que acompaña al producto. |
 
-En Innevo Chile pasé de desarrollo full stack a Lead Frontend y después a Tech Lead Frontend. Ahí definí stack y arquitectura con Angular 18 y Signals, lideré revisiones y estándares, y di mentoría al equipo. Antes trabajé en REVAI (React, Redux, microfrontends) y en Follow Hub.
+Me presento como Senior Frontend Engineer: Angular 18, Signals, TypeScript y aplicaciones enterprise. En Innevo Chile definí arquitectura frontend, trabajé con Signals y Angular Material, y acompañé al equipo en revisiones y estándares. Antes estuve en REVAI (React, Redux, microfrontends) y en Follow Hub.
 
 Algunos productos de ese recorrido: Reale Mini Flotas, Reale Denuncio, Reale Cotizador, SurTicket, la landing de Innevo y REVAI.
 
